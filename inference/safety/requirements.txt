@@ -3,3 +3,4 @@ fastapi
 loguru
 pydantic
 uvicorn
+datasets>=5.0.1 # not directly required, pinned by Snyk to avoid a vulnerability
